@@ -9,10 +9,11 @@ import Packages from "./Pages/Packages";
 import NotFound from "./Pages/NotFound";
 
 import Navbar from "./Navbar/Navbar";
-import Footer from "./Components/Footer";
+
 import CursorGlow from "./Pages/CursorGlow";
 
 import Booknow from "./LoginBook/Booknow";
+import Footer from "./Footer/Footer";
 
 
 const App = () => {
@@ -78,7 +79,7 @@ const App = () => {
 
 
 
-      <Footer />
+     <Footer/>
 
 
     </div>
