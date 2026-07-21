@@ -1,0 +1,9 @@
+@import "tailwindcss";
+button{
+    cursor: pointer;
+}
+
+::-webkit-scrollbar {
+  width: 0;
+  display: none;
+}
